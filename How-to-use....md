@@ -11,5 +11,6 @@
 4. Put the webm file for the wallpaper in its seperate folder like below.<br/>
 [[https://github.com/Leonm99/CSGO-Wallpaper-Changer/blob/master/Wallpaper%203.jpg|alt=octocat]]<br/> 
 <br/>
-5. Now all you have to do is select a wallpaper from the list and press [Change selected Wallpaper] or [Random Wallpaper]  
+5. Now all you have to do is select a wallpaper from the list and press [Change selected Wallpaper] or [Random Wallpaper]<br/>
+<br/> 
 6. If you want to change the wallpaper at random everytime you start csgo press [Create Shortcut]. This will create a shortcut for CS:GO that chooses randomly a wallpaper and then start CS:GO (really fast so go on and try it)
