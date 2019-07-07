@@ -10,4 +10,4 @@
 <br/>
 4. Now all you have to do is select a wallpaper from the list and press [Change selected Wallpaper] or [Random Wallpaper]<br/>
 <br/> 
-65shortcut for CS:GO that chooses randomly a wallpaper and then start CS:GO (really fast so go on and try it)
+5. You can also create a shortcut for CS:GO that chooses randomly a wallpaper and then start CS:GO (really fast so go on and try it)
