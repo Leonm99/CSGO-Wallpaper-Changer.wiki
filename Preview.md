@@ -1,4 +1,4 @@
-# Here are some Quick Screenshots of some of the Backgrounds:
+# Here are some Quick Screenshots of some of the Backgrounds (some of them are animated):
 
 ![😮](https://i.ibb.co/SPtG1BB/Screenshot-9.png)
 ![😮](https://i.ibb.co/cxJ2ZZ4/Screenshot-10.png)
